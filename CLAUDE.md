@@ -1,0 +1,1 @@
+- @app\page.tsx read this page a look at the design, this will be the design for the rest of this project
